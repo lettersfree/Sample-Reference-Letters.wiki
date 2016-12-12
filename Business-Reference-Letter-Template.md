@@ -1,0 +1,2 @@
+A business reference letter is written only for the business purpose to recommend an individual or any service to a company. Here in the example, an owner of a company writes this letter to an individual to refer a marketing group that the recipient is looking for.
+![](https://s-media-cache-ak0.pinimg.com/564x/d3/00/7b/d3007b90528fda377d257a12d0310ad6.jpg)
